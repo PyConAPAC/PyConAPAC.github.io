@@ -10,7 +10,8 @@ const events = [
   { year: 2026, date: '17–18 Oct', title: 'PyCon Davao 2026', location: 'Davao, Philippines', countryCode: 'PH', type: 'local', link: 'https://pycon-davao.durianpy.org' },
   { year: 2026, date: '14–15 Nov', title: 'PyCon Hong Kong 2026', location: 'Hong Kong', countryCode: 'HK', type: 'national', link: 'https://www.pycon.hk' },
   { year: 2027, date: 'June · tentative', title: 'PythonAsia 2027', location: 'Singapore', countryCode: 'SG', type: 'regional', link: 'https://pycon.sg' },
-  { year: 2027, date: '18–19 Jun', title: 'PyCon Thailand 2027', location: 'Thailand', countryCode: 'TH', type: 'national', link: 'https://th.pycon.org' }
+  { year: 2027, date: '18–19 Jun', title: 'PyCon Thailand 2027', location: 'Thailand', countryCode: 'TH', type: 'national', link: 'https://th.pycon.org' },
+  { year: 2027, date: '24–26 Sep', title: 'PyCon JP 2027', location: 'Japan', countryCode: 'JP', type: 'national', link: 'https://2027.pycon.jp/' }
 ];
 
 const eventList = document.querySelector('#event-list');
